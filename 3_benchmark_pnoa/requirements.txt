@@ -1,0 +1,18 @@
+# Entorno base: suficiente para 02_evaluacion.py, 03_figuras_e_informe.py,
+# prueba_sintetica.py y los modelos que cargan con transformers o diffusers.
+numpy
+scipy
+pandas
+matplotlib
+pillow
+
+# Solo para 00_descargar_modelos.py y 01_inferencia.py:
+torch
+torchvision
+transformers        # CHMv2 se añadió el 11-mar-2026: hace falta una versión posterior
+diffusers           # Marigold
+accelerate
+huggingface_hub
+
+# Los modelos con paquete propio (Depth Anything 3, UniDepth, MoGe, Metric3D)
+# NO van aquí: traen dependencias incompatibles entre sí. Mira el README.
